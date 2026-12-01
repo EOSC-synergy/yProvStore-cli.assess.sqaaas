@@ -15,54 +15,54 @@ sqa_criteria:
     repos:
       github.com/HPCI-Lab/yProvStore-cli git:
         commands:
-        - /usr/bin/env sh .sqa/script.saffron_positive_finch.sh
-        container: qc.acc_gunmetal_happy_mandrill
+        - /usr/bin/env sh .sqa/script.forest_silly_leopard.sh
+        container: qc.acc_cerise_clever_squid
   QC.Doc:
     repos:
       github.com/HPCI-Lab/yProvStore-cli find_doc_files.py:
         commands:
-        - /usr/bin/env sh .sqa/script.peach_serene_bat.sh
-        container: qc.doc_chartreuse_realistic_kingfisher
+        - /usr/bin/env sh .sqa/script.butterscotch_dramatic_wildcat.sh
+        container: qc.doc_rosewater_energetic_jellyfish
       github.com/HPCI-Lab/yProvStore-cli git:
         commands:
-        - /usr/bin/env sh .sqa/script.echelon_decisive_crane.sh
-        container: qc.doc_clementine_lucky_gerbil
+        - /usr/bin/env sh .sqa/script.puce_romantic_nymph.sh
+        container: qc.doc_apricot_sarcastic_eagle
       github.com/HPCI-Lab/yProvStore-cli markdownlint:
         commands:
-        - /usr/bin/env sh .sqa/script.papaya_cranky_alpaca.sh
-        container: qc.doc_viridian_nurturing_ocelot
+        - /usr/bin/env sh .sqa/script.zinnia_radiant_mink.sh
+        container: qc.doc_burgundy_easygoing_manatee
   QC.Lic:
     repos:
       github.com/HPCI-Lab/yProvStore-cli licensee:
         commands:
-        - /usr/bin/env sh .sqa/script.tangerine_happy_crocodile.sh
-        container: qc.lic_nutmeg_curious_termite
+        - /usr/bin/env sh .sqa/script.amethyst_patient_chimpanzee.sh
+        container: qc.lic_gamboge_content_quail
   QC.Sec:
     repos:
       github.com/HPCI-Lab/yProvStore-cli bandit:
         commands:
-        - /usr/bin/env sh .sqa/script.verdant_jubilant_kirin.sh
-        container: qc.sec_pearl_inventive_impala
+        - /usr/bin/env sh .sqa/script.lime_grumpy_crocodile.sh
+        container: qc.sec_rose_inspired_hare
   QC.Sty:
     repos:
       github.com/HPCI-Lab/yProvStore-cli flake8:
         commands:
-        - /usr/bin/env sh .sqa/script.raven_happy_coyote.sh
-        container: qc.sty_navy_feisty_dragon
+        - /usr/bin/env sh .sqa/script.cayenne_reflective_mink.sh
+        container: qc.sty_bone_harmonious_wildcat
       github.com/HPCI-Lab/yProvStore-cli jsonlint:
         commands:
-        - /usr/bin/env sh .sqa/script.mint_zany_opossum.sh
-        container: qc.sty_hunter_timid_wombat
+        - /usr/bin/env sh .sqa/script.cream_reliable_mink.sh
+        container: qc.sty_amaranth_gentle_snail
   QC.Uni:
     repos:
       github.com/HPCI-Lab/yProvStore-cli pytest:
         commands:
-        - /usr/bin/env sh .sqa/script.wine_wise_raccoon.sh
-        container: qc.uni_ash_determined_boar
+        - /usr/bin/env sh .sqa/script.chestnut_eccentric_meerkat.sh
+        container: qc.uni_moss_independent_opossum
   QC.Ver:
     repos:
       github.com/HPCI-Lab/yProvStore-cli get_git_tags.py:
         commands:
-        - /usr/bin/env sh .sqa/script.raspberry_ardent_echidna.sh
-        container: qc.ver_gray_agile_raven
+        - /usr/bin/env sh .sqa/script.raspberry_loyal_hippopotamus.sh
+        container: qc.ver_lemon_cheerful_gull
 timeout: 5400
