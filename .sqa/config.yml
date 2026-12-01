@@ -1,0 +1,68 @@
+config:
+  credentials: []
+  project_repos:
+    github.com/EOSC-synergy/sqaaas-tooling:
+      branch: fix/updatego
+      repo: https://github.com/EOSC-synergy/sqaaas-tooling
+    github.com/HPCI-Lab/yProvStore-cli:
+      branch: main
+      repo: https://github.com/HPCI-Lab/yProvStore-cli
+environment:
+  JPL_DOCKERFORCEBUILD: enabled
+  JPL_KEEPGOING: enabled
+sqa_criteria:
+  QC.Acc:
+    repos:
+      github.com/HPCI-Lab/yProvStore-cli git:
+        commands:
+        - /usr/bin/env sh .sqa/script.saffron_positive_finch.sh
+        container: qc.acc_gunmetal_happy_mandrill
+  QC.Doc:
+    repos:
+      github.com/HPCI-Lab/yProvStore-cli find_doc_files.py:
+        commands:
+        - /usr/bin/env sh .sqa/script.peach_serene_bat.sh
+        container: qc.doc_chartreuse_realistic_kingfisher
+      github.com/HPCI-Lab/yProvStore-cli git:
+        commands:
+        - /usr/bin/env sh .sqa/script.echelon_decisive_crane.sh
+        container: qc.doc_clementine_lucky_gerbil
+      github.com/HPCI-Lab/yProvStore-cli markdownlint:
+        commands:
+        - /usr/bin/env sh .sqa/script.papaya_cranky_alpaca.sh
+        container: qc.doc_viridian_nurturing_ocelot
+  QC.Lic:
+    repos:
+      github.com/HPCI-Lab/yProvStore-cli licensee:
+        commands:
+        - /usr/bin/env sh .sqa/script.tangerine_happy_crocodile.sh
+        container: qc.lic_nutmeg_curious_termite
+  QC.Sec:
+    repos:
+      github.com/HPCI-Lab/yProvStore-cli bandit:
+        commands:
+        - /usr/bin/env sh .sqa/script.verdant_jubilant_kirin.sh
+        container: qc.sec_pearl_inventive_impala
+  QC.Sty:
+    repos:
+      github.com/HPCI-Lab/yProvStore-cli flake8:
+        commands:
+        - /usr/bin/env sh .sqa/script.raven_happy_coyote.sh
+        container: qc.sty_navy_feisty_dragon
+      github.com/HPCI-Lab/yProvStore-cli jsonlint:
+        commands:
+        - /usr/bin/env sh .sqa/script.mint_zany_opossum.sh
+        container: qc.sty_hunter_timid_wombat
+  QC.Uni:
+    repos:
+      github.com/HPCI-Lab/yProvStore-cli pytest:
+        commands:
+        - /usr/bin/env sh .sqa/script.wine_wise_raccoon.sh
+        container: qc.uni_ash_determined_boar
+  QC.Ver:
+    repos:
+      github.com/HPCI-Lab/yProvStore-cli get_git_tags.py:
+        commands:
+        - /usr/bin/env sh .sqa/script.raspberry_ardent_echidna.sh
+        container: qc.ver_gray_agile_raven
+timeout: 5400
